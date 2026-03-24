@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* || GENERAL STYLES */
+body {
+  border-radius: 15px;
+  border: 2px solid black;
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 600;
+  margin: 5px;
+}
+
+header {
+  height: 100vh;
+}
+
+nav {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+}
+
+ul {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  list-style-type: none;
+  padding: 0;
+}
+
+/* || --- COPY THIS PART */
+    .tooltip-ui {
+    position: relative;
+    }
+
+    .tooltip-ui::after {
+    background-color: black;
+    border-radius: 10px;
+    bottom: 3rem;
+    color: #fff;
+    content: attr(data-tooltip);
+    display: none;
+    font-size: 1rem;
+    left: 50%;
+    padding: 1rem;
+    position: absolute;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    }
+
+    .tooltip-ui::before {
+    border: 12px solid transparent;
+    border-top-color: black;
+    bottom: 1.5rem;
+    content: "";
+    display: none;
+    left: 50%;
+    position: absolute;
+    transform: translateX(-50%);
+    }
+
+    .tooltip-ui:hover::after,
+    .tooltip-ui:hover::before {
+    display: block;
+    }
+
+/* || --- END OF COPY THIS PART */
